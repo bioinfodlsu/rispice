@@ -31,6 +31,6 @@ Please keep contributions focused and consistent with the existing project struc
 
 ## Seeking Support
 
-For questions about installation, usage, or configuration, please check the [README](README.md), the [project wiki](https://github.com/bioinfodlsu/rispice/wiki), and existing [GitHub issues](https://github.com/bioinfodlsu/rispice/issues) first. If your question remains unanswered, open a GitHub issue with sufficient context to help clarify your concern.
+For questions about installation, usage, or configuration, please check the [README](README.md), the [project wiki](https://github.com/bioinfodlsu/rispice/wiki), and existing [GitHub issues](https://github.com/bioinfodlsu/rispice/issues) first. If your question remains unanswered, open a GitHub issue with sufficient context to help clarify your concern. You may also contact Josef Manlapaz ([josef.paolo.manlapaz@gmail.com](mailto:josef.paolo.manlapaz@gmail.com)) if you have further questions.
 
 Thank you for helping improve RiSPICE!
