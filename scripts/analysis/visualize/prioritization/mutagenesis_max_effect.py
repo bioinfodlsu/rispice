@@ -43,7 +43,7 @@ def parse_args():
     parser.add_argument(
         "-y",
         "--y_label",
-        default="Max Variant Effect Score",
+        default="Max Overall Score",
         help="Label for the y-axis (default: %(default)s).",
     )
 
