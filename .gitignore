@@ -38,7 +38,6 @@ data/prep
 .analysis/
 
 # Generated Figures
-/figures
 /figures2
 .figures/
 
