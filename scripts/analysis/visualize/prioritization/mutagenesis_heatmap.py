@@ -85,11 +85,11 @@ print(f"Plotting the data...")
 sns.set_theme(style="whitegrid", font="Open Sans")
 plt.figure(figsize=(35, 4))
 
+max_abs: float | None = None
 if args.feature:
     color = "PiYG"
     highlight_color = "black"
-    
-    max_abs = np.abs(matrix_df.to_numpy()).max()
+    max_abs = float(np.abs(matrix_df.to_numpy()).max())
 else:
     color = "Blues"
     highlight_color = "red"
@@ -98,18 +98,22 @@ ax = sns.heatmap(
     matrix_df.T,
     cmap=color,
     linewidths=0.2,
-    vmin=None if not args.feature else -max_abs,
-    vmax=None if not args.feature else max_abs,
+    vmin=None if max_abs is None else -max_abs,
+    vmax=None if max_abs is None else max_abs,
     cbar_kws={"pad": 0.01},
 )
 
+cbar = ax.collections[0].colorbar
+if cbar is not None:
+    cbar.ax.tick_params(labelsize=16)
+
 ax.set(xlabel=None, ylabel=None)
 ax.tick_params(axis="y", labelrotation=0)
-ax.set_xticklabels(ax.get_xticklabels(), weight="semibold")
-ax.set_yticklabels(ax.get_yticklabels(), weight="semibold")
+ax.set_xticklabels(ax.get_xticklabels(), weight="semibold", fontsize=18)
+ax.set_yticklabels(ax.get_yticklabels(), weight="semibold", fontsize=18)
 
-ax.set_xlabel(args.x_label, fontweight="semibold")
-ax.set_ylabel(args.y_label, fontweight="semibold")
+ax.set_xlabel(args.x_label, weight="semibold", labelpad=20, fontsize=24)
+ax.set_ylabel(args.y_label, weight="semibold", labelpad=22, fontsize=22)
 
 if args.title:
     title = args.title
