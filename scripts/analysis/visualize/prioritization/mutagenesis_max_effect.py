@@ -43,7 +43,7 @@ def parse_args():
     parser.add_argument(
         "-y",
         "--y_label",
-        default="Max Variant Effect Score",
+        default="Max Overall Score",
         help="Label for the y-axis (default: %(default)s).",
     )
 
@@ -84,17 +84,21 @@ plt.figure(figsize=(25, 4))
 ax = sns.lineplot(data=df, x="id", y="max_effect", marker="o")
 
 # Replace x-axis ticks with ref alleles
-plt.xticks(ticks=range(len(df)), labels=df["ref"])
-ax.tick_params(axis='x', labelrotation=0)
-ax.set_xticklabels(ax.get_xticklabels(), weight='semibold')
+plt.xticks(ticks=range(len(df)), labels=df["ref"].astype(str).tolist())
+ax.tick_params(axis="x", labelrotation=0, labelsize=15)
+ax.tick_params(axis="y", labelsize=14)
+
+for tick in ax.get_xticklabels():
+    tick.set_fontweight("semibold")
+for tick in ax.get_yticklabels():
+    tick.set_fontweight("semibold")
 
 # Add significance line if there are significant points
 if sig_line is not None:
     ax.axhline(y=sig_line, color="red", linestyle="--", linewidth=2)
-    # ax.legend(fontsize=12)
 
-ax.set_xlabel(args.x_label, fontweight="semibold")
-ax.set_ylabel(args.y_label, fontweight="semibold")
+ax.set_xlabel(args.x_label, weight="semibold", labelpad=15, fontsize=24)
+ax.set_ylabel(args.y_label, weight="semibold", labelpad=18, fontsize=18)
 
 if args.title:
     title = args.title
