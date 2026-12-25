@@ -4,8 +4,7 @@ RiSPICE (Rice SNP Prioritization Integrating Chromatin Effects) is a method for 
 
 This repository accompanies the paper:
 
-> **Prioritizing Non-coding Variants in Rice GWAS Loci with a Chromatin-Informed DNA Language Model**  
-> *bioRxiv* (2026). https://doi.org/10.64898/2026.07.24.740656
+> Josef Paolo A. Manlapaz and Anish M. S. Shrestha (2026). Prioritizing non-coding variants in rice with a chromatin-informed DNA language model. *Gigabyte*. https://doi.org/10.46471/gigabyte.202
 
 ## What You Can Do with RiSPICE
 
@@ -56,6 +55,21 @@ You can report issues or suggest improvements through the [GitHub Issues page](h
 
 If you use RiSPICE in your research, please cite the associated paper.
 
+<details>
+<summary>BibTeX</summary>
+  
+```bibtex
+@article{manlapaz_shrestha_rispice_2026,
+  author  = {Manlapaz, Josef Paolo A. and Shrestha, Anish M. S.},
+  title   = {Prioritizing non-coding variants in rice with a chromatin-informed DNA language model},
+  journal = {Gigabyte},
+  year    = {2026},
+  doi     = {10.46471/gigabyte.202},
+  url     = {https://doi.org/10.46471/gigabyte.202}
+}
+```
+</details>
+  
 ## License
 
 This project is released under the MIT License. See the LICENSE file for details.
